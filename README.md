@@ -1,4 +1,4 @@
-# Iris
+# Sirius
 
 A single-file **Luau bytecode decompiler** written in JavaScript. No dependencies, runs in Node.js and in the browser.
 
