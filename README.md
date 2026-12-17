@@ -1,8 +1,8 @@
 # Sirius
 
-A single-file **Luau bytecode decompiler** written in JavaScript. No dependencies, runs in Node.js and in the browser.
+This is for Educational Purposes Only.
 
-Iris takes compiled Luau bytecode and turns it back into readable Luau source. It was originally built for my own executor and I open sourced it so others can learn from it and build on it.
+SIirus takes compiled Luau bytecode and turns it back into readable Luau source. It was originally built for Sirius's External and Executor and I open sourced it so others can learn from it and build on it.
 
 > Made by **1825i** (aka **1285i**)
 
