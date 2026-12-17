@@ -1,6 +1,24 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
-// Copyright (c) 2026 1285i (aka 1825i, 1519238956754145321) . Commercial use requires a separate license.
+// SPDX-License-Identifier: AGPL-3.0-or-later
+//
+// Sirius - Luau bytecode decompiler
+// Copyright (C) 2026 1825i (aka 1285i)
 // https://github.com/1285i/cool-decompiler
+//
+// This program is free software: you can redistribute it and/or modify
+// it under the terms of the GNU Affero General Public License as published
+// by the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// This program is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// GNU Affero General Public License for more details.
+//
+// You should have received a copy of the GNU Affero General Public License
+// along with this program. If not, see <https://www.gnu.org/licenses/>.
+//
+// Commercial licensing for closed-source use is available. Open an issue
+// on the repository above to ask.
 
 "use strict";
 
@@ -3999,7 +4017,7 @@ function render_chunk (program) {
    out.indent = 0
 	st.walk(out, 0, main.code.length, -1, false)
 
-   let res = "-- iris decompiler v1\n\n";
+   let res = "-- Decompiled using Sirius Decompiler\n\n";
 	const is_block_open = (s) => s.slice(0, 9) === 'function ' || s.slice(0, 15) === 'local function '
   const is_end_line = (s) => s === "end";
     for (let i = 0; i < out.lines.length; i++) {
@@ -4068,7 +4086,7 @@ function disasm(input) {
 	return disassemble(program);
 }
 
-const iris = {
+const sirius = {
   decompile,
    decompileResult,
   decompileBase64,
@@ -4082,10 +4100,10 @@ const iris = {
   versionRange: [LBC_VERSION_MIN, LBC_VERSION_MAX],
 }
 
-if (typeof globalThis !== "undefined") globalThis.iris = iris
-if (typeof globalThis !== 'undefined') globalThis.IrisDecompiler = iris;
-if (typeof window !== 'undefined' && window !== globalThis) window.iris = iris
-if (typeof module !== 'undefined' && module.exports) module.exports = iris
+if (typeof globalThis !== "undefined") globalThis.sirius = sirius
+if (typeof globalThis !== 'undefined') globalThis.SiriusDecompiler = sirius;
+if (typeof window !== 'undefined' && window !== globalThis) window.sirius = sirius
+if (typeof module !== 'undefined' && module.exports) module.exports = sirius
 
 })()
 // made by 1825i aka 1519238956754145321
